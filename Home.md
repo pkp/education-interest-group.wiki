@@ -1,1 +1,1 @@
-Welcome to the education-interest-group wiki!
+Welcome to the PKP Education Interest Group wiki!
